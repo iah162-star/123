@@ -1,0 +1,76 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: f4f4f4;
+}
+header{
+    background-color: mediumpurple;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 20px;
+}
+.container{
+    display: flex;
+    min-height: 75px;
+    grid-template-columns: repeat(auto-fit,minmax (200px,1fr));
+        flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+aside{
+    background-color: plum;
+    width: 25%;
+    padding: 20px;
+}
+aside h2{
+    margin-bottom: 15px;
+}
+aside ul{
+    list-style: none;
+}
+aside ul li{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px 0;
+}
+main{
+    background-color:rgb(61, 36, 78);
+    width: 75%;
+    padding: 20px;
+}
+main h2{
+    color: white;
+    margin-bottom: 15px;
+}
+main p{
+    color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin: 10px 0;
+
+}
+footer{
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+a{
+    margin: 5px 0;
+    display: inline-block;
+    color: rgb(71, 12, 91);
+    border: 10px solid  rgb(181, 156, 219);
+    border-radius: 200px;
+    border-top-left-radius:30px ;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 30px;
+
+}
+a:hover{
+    background-color: rgb(181, 156, 219);
+}
